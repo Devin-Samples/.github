@@ -8,7 +8,7 @@ information to effectively respond to your bug report or contribution.
 
 ## Security issue notifications
 
-If you discover a potential security issue in this project we ask that you notify Cognition AI via email at opensource@cognition.ai. Please do **not** create a public GitHub issue.
+If you discover a potential security issue in this project we ask that you notify Cognition AI via email at brian.smitches@cognition.ai. Please do **not** create a public GitHub issue.
 
 ## Reporting Bugs/Feature Requests
 
@@ -50,7 +50,7 @@ Looking at the existing issues is a great way to find something to contribute on
 
 This project has adopted the [Contributor Covenant Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
 For more information see the [Code of Conduct FAQ](https://www.contributor-covenant.org/faq) or contact
-opensource@cognition.ai with any additional questions or comments.
+brian.smitches@cognition.ai with any additional questions or comments.
 
 ## Licensing
 
